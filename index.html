@@ -19,7 +19,7 @@
   <script src="js/main.js" defer></script>
 </head>
 
-<body class>
+<body class="bg-black">
   <!-- SVG sprite: each <symbol> is drawn wherever <use href="#icon-..."> appears. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="icon-menu" viewBox="0 0 24 24">
@@ -59,7 +59,18 @@
  
 
   <!-- ===================== HEADER ===================== -->
-  
+  <header class="fixed inset-0 bg-purple text-white h-(--header-height) flex items-center">
+    <button class="grid size-11 place-items-center text-2xl lg:hidden">
+      <svg class="stroke-current stroke-2 icon">
+        <use href="#icon-menu"/>
+      </svg>
+    </button>
+    <nav class="hidden lg:block">
+      NAV STUFF
+    </nav>
+
+    <a  class="absolute top-0 w-50 left-1/2 -translate-x-1/2" href="#"> <img src="assets/images/logo.png"> </a>
+  </header>  
 
   <!-- ===================== MOBILE MENU (native dialog) ===================== -->
 
@@ -97,9 +108,6 @@
         <li><a class="hover:opacity-70" href="#">Contact</a></li>
       </ul>
     </nav>
-
-    <img class="" src="assets/images/logo-white.png" alt="Snack'n Waffles" width="400" height="400"
-      loading="lazy">
 
     <ul class="">
       <li>
