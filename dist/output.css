@@ -202,9 +202,6 @@
   .left-1\/2 {
     left: calc(1 / 2 * 100%);
   }
-  .left-16 {
-    left: calc(var(--spacing) * 16);
-  }
   .z-50 {
     z-index: 50;
   }
@@ -250,20 +247,11 @@
   .h-\(--header-height\) {
     height: var(--header-height);
   }
-  .h-24 {
-    height: calc(var(--spacing) * 24);
-  }
-  .h-60 {
-    height: calc(var(--spacing) * 60);
-  }
   .h-125 {
     height: calc(var(--spacing) * 125);
   }
   .h-170 {
     height: calc(var(--spacing) * 170);
-  }
-  .h-\[500px\] {
-    height: 500px;
   }
   .max-h-100 {
     max-height: calc(var(--spacing) * 100);
@@ -332,9 +320,6 @@
   .self-end-safe {
     align-self: safe flex-end;
   }
-  .self-start {
-    align-self: flex-start;
-  }
   .overflow-hidden {
     overflow: hidden;
   }
@@ -345,9 +330,6 @@
   .border-b {
     border-bottom-style: var(--tw-border-style);
     border-bottom-width: 1px;
-  }
-  .bg-\(--color-yellow\) {
-    background-color: var(--color-yellow);
   }
   .bg-purple {
     background-color: var(--color-purple);
@@ -426,6 +408,34 @@
       --logo-size: 11.25rem;
     }
   }
+}
+@keyframes drift {
+  from {
+    transform: translateY(calc(var(--shift) * -1));
+  }
+  to {
+    transform: translateY(var(--shift));
+  }
+}
+.photo-band {
+  height: 90vh;
+  overflow: clip;
+  view-timeline: --band;
+  position: relative;
+}
+.photo-band-img {
+  width: 100%;
+  height: 150%;
+  object-fit: cover;
+  display: block;
+  --shift: 30%;
+  animation: drift linear both;
+  animation-timeline: --band;
+  position: absolute;
+  top: 0;
+  right: 0;
+  top: -20%;
+  bottom: -20%;
 }
 @property --tw-translate-x {
   syntax: "*";
