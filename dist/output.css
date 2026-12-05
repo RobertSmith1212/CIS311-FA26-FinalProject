@@ -37,6 +37,8 @@
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --tracking-widest: 0.1em;
+    --radius-3xl: 1.5rem;
+    --radius-4xl: 2rem;
     --default-transition-duration: 150ms;
     --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
     --default-font-family: var(--font-sans);
@@ -263,6 +265,9 @@
   .mt-5 {
     margin-top: calc(var(--spacing) * 5);
   }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
   .mb-7 {
     margin-bottom: calc(var(--spacing) * 7);
   }
@@ -334,8 +339,23 @@
   .h-\(--header-height\) {
     height: var(--header-height);
   }
+  .h-2\.5 {
+    height: calc(var(--spacing) * 2.5);
+  }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
   .h-10 {
     height: calc(var(--spacing) * 10);
+  }
+  .h-15 {
+    height: calc(var(--spacing) * 15);
+  }
+  .h-30 {
+    height: calc(var(--spacing) * 30);
+  }
+  .h-50 {
+    height: calc(var(--spacing) * 50);
   }
   .h-125 {
     height: calc(var(--spacing) * 125);
@@ -355,6 +375,9 @@
   .w-1\/3 {
     width: calc(1 / 3 * 100%);
   }
+  .w-2\.5 {
+    width: calc(var(--spacing) * 2.5);
+  }
   .w-2xl {
     width: var(--container-2xl);
   }
@@ -366,6 +389,9 @@
   }
   .w-\[50\%\] {
     width: 50%;
+  }
+  .w-\[75\%\] {
+    width: 75%;
   }
   .w-fit {
     width: fit-content;
@@ -449,6 +475,9 @@
   .place-items-center {
     place-items: center;
   }
+  .content-center {
+    align-content: center;
+  }
   .items-center {
     align-items: center;
   }
@@ -508,6 +537,12 @@
   }
   .overscroll-x-contain {
     overscroll-behavior-x: contain;
+  }
+  .rounded-3xl {
+    border-radius: var(--radius-3xl);
+  }
+  .rounded-4xl {
+    border-radius: var(--radius-4xl);
   }
   .rounded-full {
     border-radius: calc(infinity * 1px);
@@ -578,11 +613,17 @@
   .bg-yellow {
     background-color: var(--color-yellow);
   }
+  .bg-\[url\(\'\.\.\/assets\/images\/hero-bg\.jpg\'\)\] {
+    background-image: url('../assets/images/hero-bg.jpg');
+  }
   .fill-current {
     fill: currentcolor;
   }
   .fill-none {
     fill: none;
+  }
+  .fill-purple {
+    fill: var(--color-purple);
   }
   .stroke-current {
     stroke: currentcolor;
@@ -622,6 +663,9 @@
   }
   .text-right {
     text-align: right;
+  }
+  .align-middle {
+    vertical-align: middle;
   }
   .font-body {
     font-family: var(--font-body);
@@ -676,6 +720,9 @@
   .tracking-widest {
     --tw-tracking: var(--tracking-widest);
     letter-spacing: var(--tracking-widest);
+  }
+  .text-gray-400 {
+    color: var(--color-gray-400);
   }
   .text-purple {
     color: var(--color-purple);
