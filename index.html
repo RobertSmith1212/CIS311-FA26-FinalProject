@@ -100,11 +100,60 @@
    </section>
 
     <!-- ===================== PRODUCT ===================== -->
-    <section class="grid h-fit grid-cols-2 bg-white max-lg:grid-cols-1 justify-self-center">
-      <div class="grid w-1/2 justify-self-center-center">
-        <img src="assets/images/gallery-1-thumb.png">
+    <section class="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-10 w-full bg-white justify-self-center m-15 max-lg:grid-cols-1">
+      <div class="min-w-0 ml-15 max-lg:ml-0" data-carousel>
+        <ul class="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain scrollbar-none" data-carousel-track
+          tabindex="0" aria-label="Product photos">
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-1.png" alt="Box of Wild Blueberry Snack'n Waffles" width="800" height="800">
+          </li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-2.png" alt="Single wrapped Wild Blueberry waffle" width="800" height="800"
+              loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-3.jpg" alt="Wrapped waffle packed in a lunch box with fruit" width="800"
+              height="800" loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-4.jpg" alt="Box of waffles on a kitchen counter" width="800" height="800"
+              loading="lazy"></li>
+          <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+              src="assets/images/gallery-5.jpg" alt="Wild Blueberry waffles falling through the air" width="800"
+              height="800" loading="lazy"></li>
+        </ul>
+
+        <!-- Desktop: thumbnails -->
+        <ul class="mt-1.5 hidden grid-cols-5 gap-1.5 md:grid">
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+              type="button" data-carousel-go="0" aria-label="Show photo 1"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-1-thumb.png" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+              type="button" data-carousel-go="1" aria-label="Show photo 2"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-2-thumb.png" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+              type="button" data-carousel-go="2" aria-label="Show photo 3"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-3-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+              type="button" data-carousel-go="3" aria-label="Show photo 4"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-4-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+          <li><button
+              class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+              type="button" data-carousel-go="4" aria-label="Show photo 4"><img
+                class="aspect-square w-full object-cover" src="assets/images/gallery-5-thumb.jpg" alt="" width="240"
+                height="240"></button></li>
+          </li>
+        </ul>
       </div>
-      <div class="max-w-xl m-4">
+            
+
+      <div class="max-w-xl m-4 just">
         <h2 class="text-purple font-heading text-7xl font-bold mb-7 max-md:text-4xl max-md:justify-self-center">Wild Blueberry!</h2>
         <p class="font-body text-[20px] max-w-125 mb-7">Phenomenal flavor, straight out of the freezer! Snack'n Waffles are ready to eat, already sweet making them the perfect breakfast, lunch and snack, no matter how much else you have on your plate! </p>
         <ol class="list-[circle] pl-15 font-body text-[18px] mb-7">
@@ -115,12 +164,108 @@
           <li>No artificial flavors, preservatives or colors added</li>
           <li>No high fructose corn syrup</li>
         </ol>
-
-        <p>INGREDIENTS</p>
-        <p>NUTRITION</p>
-
         
+        <details class="group hover:cursor-pointer">
+          <summary class="flex list-none ml-auto justify-between border-b border-black mb-7 font-body text-[18px] font-bold">
+          INGREDIENTS
+          <svg class="flex  size-9 stroke-2 transition-transform origin-center group-open:rotate-90">
+            <use href="/assets/icons/chevron-right.svg"/>
+          </svg>
+          </summary>
+          <p class="font-body text-[14px] font-normal">Organic Whole Wheat Flour, Enriched Wheat Flour (Wheat Flour, Niacin, Reduced Iron, Thiamine Mononitrate, Riboflavin, Folic Acid), Beet Sugar, Whole Eggs, Palm Fruit Oil RSPO*, Non-Fat Milk, Blueberry Pieces (Sugar, Organic Wheat Flour, Canola Oil, Wheat Starch, Dextrose, Colored with Fruit Juice, Natural Flavor, Blueberry Solids, Sodium Bicarbonate), Yeast, Butter (Cream, Salt), Salt, Wheat Protein, Natural Flavor, Enzymes. *Certified Sustainable Palm Oil.</p>
+          <p class="mt-5 mb-10 font-body text-[14px] font-bold">CONTAINS: MILK, EGG, AND WHEAT.</p>
+        </details>
 
+        <details class="group hover:cursor-pointer font-body text-[18px] font-bold">
+          <summary class="flex list-none ml-auto justify-between border-b border-black">
+          NUTRITION
+          <svg class="flex  size-9 stroke-2 transition-transform origin-center group-open:rotate-90">
+            <use href="/assets/icons/chevron-right.svg"/>
+          </svg>
+          </summary>
+
+
+        <div class="overflow-x-auto">
+          <table class="w-full border border-gray-300 border-collapse text-left">
+            <thead class="bg-gray-300">
+              <tr class="border-b border-gray-300">
+                <th colspan="2" class="px-4 py-3 font-heading font-bold">
+                  WILD BLUEBERRY RETAIL NUTRITION FACTS
+                </th>
+              </tr>
+            </thead>
+
+            <tbody class="[&>tr]:relative [&>tr]:after:absolute [&>tr]:after:inset-x-4 [&>tr]:after:bottom-0 [&>tr]:after:h-px [&>tr]:after:bg-gray-300 [&>tr:hover]:bg-gray-200 [&_td]:px-4 [&_td]:py-2 hover:cursor-pointer">
+              <tr>
+                <td colspan="2">6 servings per container</td>
+              </tr>
+              <tr>
+                <td>Serving Size</td>
+                <td>1 Waffle (55g)</td>
+              </tr>
+              <tr>
+                <td>Calories</td>
+                <td>200</td>
+              </tr>
+              <tr>
+                <td>Total Fat</td>
+                <td>8g (10%DV)</td>
+              </tr>
+              <tr>
+                <td>Saturated Fat</td>
+                <td>3g (20%DV)</td>
+              </tr>
+              <tr>
+                <td>Trans Fat</td>
+                <td>0g</td>
+              </tr>
+              <tr>
+                <td>Cholesterol</td>
+                <td>25mg (8%DV)</td>
+              </tr>
+              <tr>
+                <td>Sodium</td>
+                <td>230mg (10%DV)</td>
+              </tr>
+              <tr>
+                <td>Total Carbohydrate</td>
+                <td>30g (11%DV)</td>
+              </tr>
+              <tr>
+                <td>Dietary Fiber</td>
+                <td>2g (7%DV)</td>
+              </tr>
+              <tr>
+                <td>Total Sugars</td>
+                <td>12g</td>
+              </tr>
+              <tr>
+                <td></td>
+                <td>Includes 11g Added Sugars (22%DV)</td>
+              </tr>
+              <tr>
+                <td>Protein</td>
+                <td>5g (10%DV)</td>
+              </tr>
+              <tr>
+                <td>Vitamin D</td>
+                <td>0%</td>
+              </tr>
+              <tr>
+                <td>Calcium</td>
+                <td>2%</td>
+              </tr>
+              <tr>
+                <td>Potassium</td>
+                <td>2%</td>
+              </tr>
+              <tr>
+                <td>Iron</td>
+                <td>6%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
